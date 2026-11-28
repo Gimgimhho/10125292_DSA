@@ -49,3 +49,67 @@ Số khách đang chờ: 3
 Số khách đang chờ: 1
    STT 3: Lê Hoàng Cường (Chuyển tiền)
 
+
+=== BÀI 4: MÔ PHỎNG LỊCH SỬ TRÌNH DUYỆT ===
+Đang truy cập: google.com
+Đang truy cập: youtube.com
+Quay lại: google.com
+Tiến lên: youtube.com
+Trang hiện tại: youtube.com
+
+=== BÀI 5: KIỂM TRA CHUỖI NGOẶC () ĐÚNG ===
+Nhập xâu chỉ chứa các ký tự '(' và ')': (()))(((
+Kết quả: Xâu sai
+
+=== BÀI 6: MÔ PHỎNG HỆ THỐNG IN ===
+Đã thêm 'BaoCao_CTDL.pdf' vào hàng đợi.
+Đã thêm 'BaiTap_StackQueue.docx' vào hàng đợi.
+Đã thêm 'Slide_ThuyetTrinh.pptx' vào hàng đợi.
+Danh sách chờ in:
+- BaoCao_CTDL.pdf
+- BaiTap_StackQueue.docx
+- Slide_ThuyetTrinh.pptx
+Đang in tài liệu: BaoCao_CTDL.pdf
+Danh sách chờ in:
+- BaiTap_StackQueue.docx
+- Slide_ThuyetTrinh.pptx
+
+=== BÀI 7: MÔ PHỎNG ĐƯỜNG TRUYỀN DỮ LIỆU ===
+Đã gửi gói tin: Packet_01
+Đã gửi gói tin: Packet_02
+Đã gửi gói tin: Packet_03
+Các gói dữ liệu đang chờ xử lý:
+- Packet_01
+- Packet_02
+- Packet_03
+Đã nhận và xử lý gói tin: Packet_01
+Các gói dữ liệu đang chờ xử lý:
+- Packet_02
+- Packet_03
+
+=== BÀI 8: MÔ PHỎNG DỊCH VỤ KHÁCH HÀNG ===
+Đã thêm khách hàng 'STT 01 - Nguyễn Văn An' vào hàng đợi.
+Đã thêm khách hàng 'STT 02 - Trần Thị Bình' vào hàng đợi.
+Đã thêm khách hàng 'STT 03 - Lê Hoàng Cường' vào hàng đợi.
+Danh sách khách hàng đang chờ:
+- STT 01 - Nguyễn Văn An
+- STT 02 - Trần Thị Bình
+- STT 03 - Lê Hoàng Cường
+Đang phục vụ khách hàng: STT 01 - Nguyễn Văn An
+Danh sách khách hàng đang chờ:
+- STT 02 - Trần Thị Bình
+- STT 03 - Lê Hoàng Cường
+
+=== BÀI 9: TÍNH GIÁ TRỊ BIỂU THỨC HẬU TỐ ===
+Nhập biểu thức hậu tố (các phần tử cách nhau bởi dấu cách, VD: 3 4 2 * +): 2 3 4 * +
+Giá trị của biểu thức hậu tố là: 14
+
+=== BÀI 10: KIỂM TRA TÍNH HỢP LỆ BIỂU THỨC TRUNG TỐ ===
+Nhập công thức toán học trung tố: 8 * 8 8 * 8
+Kết quả: Biểu thức hợp lệ
+
+=== BÀI 11: TÍNH GIÁ TRỊ BIỂU THỨC TRUNG TỐ ===
+Nhập biểu thức trung tố (các phần tử cách nhau bởi dấu cách, VD: ( 3 + 4 ) * 2): ( 3 + 4 ) * 2)
+Lỗi: Biểu thức trung tố không hợp lệ!
+
+
