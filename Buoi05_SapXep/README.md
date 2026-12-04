@@ -1,6 +1,6 @@
 === DANH SÁCH SINH VIÊN BAN ĐẦU ===
 Mã: SV01   | Họ tên: Nguyễn Văn C       | M1: 7,5  | M2: 8    | M3: 7    | ĐTB: 7,50
-Mã: SV02   | Họ tên: Trần Thị A         | M1: 9    | M2: 8,5  | M3: 9,5  | ĐTB: 9,00
+Mã: SV02   | Họ tên: Trần Thị A         | M1: 9    | M2: 8,5  | M3: 9,5  | ĐTB: 9,00 
 Mã: SV03   | Họ tên: Lê Văn D           | M1: 6    | M2: 6,5  | M3: 7    | ĐTB: 6,50
 Mã: SV04   | Họ tên: Phạm Thị B         | M1: 8    | M2: 8,5  | M3: 8    | ĐTB: 8,17
 
