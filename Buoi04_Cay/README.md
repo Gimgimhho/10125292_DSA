@@ -15,3 +15,4 @@ D:\Cấu trúc dữ liệu giải thuật\Buổi 1\TH4\bin\Debug\net10.0\TH4.exe
 To automatically close the console when debugging stops, enable Tools->Options->Debugging->Automatically close the console when debugging stops.
 Press any key to close this window . . .
 
+ 
